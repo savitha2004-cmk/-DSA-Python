@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # DSA with Python
 
 My journey of learning Data Structures and Algorithms.
@@ -18,3 +19,7 @@ My journey of learning Data Structures and Algorithms.
 - enumerate()
 - Finding the difference
 - Checking whether an element exists in a dictionary
+=======
+# -DSA-Python
+My Python DSA and LeetCode problem-solving journey
+>>>>>>> 3b4162f9d1eaf22571f2062134a3fe96594b69c7
